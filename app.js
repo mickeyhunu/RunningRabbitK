@@ -5,11 +5,22 @@ import cors from "cors";
 import helmet from "helmet";
 
 import pageRouter from "./src/routes/pageRoutes.js";
+import { siteMetadata } from "./src/config/seo.js";
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
 const app = express();
+
+// www.gangnamdaltokki.com 등 비정규 호스트는 정규 도메인으로 301 통합 (중복 색인 방지)
+const canonicalHost = new URL(siteMetadata.baseUrl).host;
+app.use((req, res, next) => {
+  if (req.hostname === `www.${canonicalHost}`) {
+    res.redirect(301, `${siteMetadata.baseUrl}${req.originalUrl}`);
+    return;
+  }
+  next();
+});
 
 app.use(helmet({ contentSecurityPolicy: false }));
 app.use(cors());
@@ -25,7 +36,7 @@ app.use(
     setHeaders: (res, filePath) => {
       const fileName = path.basename(filePath);
 
-      if (["robots.txt", "sitemap.xml", "rss.xml"].includes(fileName)) {
+      if (["robots.txt", "sitemap.xml", "rss.xml", "llms.txt", "site.webmanifest"].includes(fileName)) {
         res.setHeader("Cache-Control", "public, max-age=3600");
         return;
       }

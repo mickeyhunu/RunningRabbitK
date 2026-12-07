@@ -1,13 +1,14 @@
 {
   "name": "강남 달토 | Running Rabbit",
   "short_name": "Running Rabbit",
+  "description": "강남 달토 · 달리는토끼(Running Rabbit) 공식 홈페이지",
+  "lang": "ko-KR",
+  "start_url": "/",
+  "scope": "/",
   "icons": [
-    {
-      "src": "/favicon.png",
-      "sizes": "1254x1254",
-      "type": "image/png",
-      "purpose": "any"
-    }
+    { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/favicon.png", "sizes": "1254x1254", "type": "image/png", "purpose": "any" }
   ],
   "theme_color": "#080509",
   "background_color": "#080509",

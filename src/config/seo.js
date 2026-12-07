@@ -29,215 +29,112 @@ export const siteMetadata = {
   ],
 };
 
-export const navigationLinks = [
-  { label: "브랜드", href: "#brand" },
-  { label: "공간", href: "#spaces" },
-  { label: "라운지 경험", href: "#experience" },
-  { label: "예약 안내", href: "#contact" },
-  { label: "운영 정책", href: "#policy" },
-];
-
-export const heroContent = {
-  heading: "강남 달토 · 달리는토끼 공식 홈페이지",
-  subheading:
-    "프리미엄 라운지 & 카라오케 브랜드 \"Running Rabbit\"의 공간, 예약, 운영 철학과 달토출근부·달토엔트리·달토웨이팅·달토초이스톡 확인 동선을 한눈에 확인하세요.",
-  cta: { label: "예약·문의하기", href: "#contact" },
-};
-
-export const sections = [
-  {
-    id: "brand",
-    title: "브랜드 아이덴티티",
-    summary:
-      "강남에서 주목받는 프리미엄 라운지 & 카라오케 브랜드, 달토·달리는토끼(Running Rabbit)의 공식 정보 허브입니다.",
-    bullets: [
-      "세련된 라운지 무드와 감각적인 조명 설계",
-      "합법·건전 운영을 지향하는 공식 채널",
-      "브랜드 스토리와 공간 컨셉을 투명하게 안내",
-    ],
-  },
-  {
-    id: "spaces",
-    title: "공간 & 시설",
-    summary:
-      "1~10인 프라이빗 룸부터 단체 룸까지, 목적에 맞춰 선택할 수 있는 다양한 공간을 제공합니다.",
-    bullets: [
-      "프리미엄 사운드 & 무드 조명 커스터마이즈",
-      "라운지형 좌석과 고급 테이블 세팅",
-      "간단한 다과와 음료를 포함한 기본 케어",
-    ],
-  },
-  {
-    id: "experience",
-    title: "라운지 경험",
-    summary:
-      "품격 있는 음악과 편안한 좌석, 프라이버시 중심의 동선 설계로 누구나 즐길 수 있는 공간을 지향합니다.",
-    bullets: [
-      "요청 분위기에 맞춘 음향·조명 세팅",
-      "친구 모임, 비즈니스 미팅, 축하 이벤트에 최적화",
-      "전담 매니저의 세심한 동선 케어와 응대",
-    ],
-  },
-  {
-    id: "contact",
-    title: "예약 & 문의",
-    summary: "방문 예정 시간, 인원, 원하는 분위기만 알려주시면 최적의 룸과 예상 금액을 안내드립니다.",
-    bullets: [
-      "전화·메신저로 24시간 상담", 
-      "사전 예약 시 대기 최소화 및 맞춤 룸 배정",
-      "이벤트/할인 여부 사전 안내로 투명한 비용 고지",
-    ],
-  },
-  {
-    id: "policy",
-    title: "운영 정책",
-    summary:
-      "모든 방문객이 안심할 수 있도록 합법적이고 안전한 운영 원칙을 준수합니다.",
-    bullets: [
-      "불법·유사 성행위 및 미성년자 출입 금지",
-      "CCTV와 보안 인력 기반의 안전 관리(룸 내부 촬영 없음)",
-      "개인정보 보호 및 결제 보안 절차 준수",
-    ],
-  },
-];
-
-export const homeMeta = {
-  title: "강남 달토 · 달리는토끼 공식 홈페이지",
+// 화면(home.html)에 노출된 정보와 동일하게 유지해야 하는 업장 기본 정보(NAP).
+// 구조화 데이터(JSON-LD), llms.txt 등 검색엔진·AI 답변 엔진용 데이터는 모두 이 값을 사용합니다.
+export const businessProfile = {
+  name: "강남달토 (달리는토끼)",
+  legalName: "주식회사 달리는토끼",
+  alternateName: ["달토", "강남달토", "강남 달토", "달리는토끼", "러닝래빗", "러닝레빗", "런닝래빗", "런닝레빗", "Running Rabbit"],
   description:
-    "Running Rabbit 공식 사이트에서 프리미엄 라운지 공간, 예약 방법, 달토출근부·달토엔트리·달토웨이팅·달토초이스톡 확인 동선을 확인하세요.",
-  canonical: `${siteMetadata.baseUrl}/`,
-  openGraph: {
-    type: "website",
-    url: `${siteMetadata.baseUrl}/`,
-    image: `${siteMetadata.baseUrl}/og-image.png`,
+    "서울 강남구 역삼동 삼정호텔 지하에 위치한 하이퍼블릭 가라오케 달리는토끼(Running Rabbit, 약칭 달토) 공식 홈페이지. 달토출근부·달토엔트리·달토웨이팅·달토초이스톡 확인, 강남 전 지역 무료 픽업과 발렛파킹을 안내합니다.",
+  telephone: "+82-10-5733-8710",
+  telephoneDisplay: "010-5733-8710",
+  taxID: "316-81-29110",
+  foundingDate: "2020",
+  address: {
+    streetAddress: "봉은사로 150 삼정호텔 지하",
+    addressLocality: "강남구",
+    addressRegion: "서울특별시",
+    addressCountry: "KR",
+    display: "서울특별시 강남구 봉은사로 150 삼정호텔 지하 (역삼동 604-11)",
   },
-  structuredData: {
-    "@context": "https://schema.org",
-    "@type": "WebSite",
-    name: siteMetadata.name,
-    url: siteMetadata.baseUrl,
-    inLanguage: siteMetadata.language,
-    description: siteMetadata.description,
-    potentialAction: {
-      "@type": "SearchAction",
-      target: `${siteMetadata.baseUrl}/?q={search_term_string}`,
-      "query-input": "required name=search_term_string",
-    },
-  },
+  geo: { latitude: 37.501198, longitude: 127.038474 },
+  opens: "18:00",
+  closes: "15:00",
+  hoursDisplay: "매일 오후 6시 ~ 익일 오후 3시, 365일 연중무휴",
+  nearbyStations: ["강남역", "역삼역", "신논현역", "언주역"],
+  priceRange: "₩₩₩",
+  mapUrl: "https://map.kakao.com/link/search/서울특별시%20강남구%20봉은사로%20150",
+  image: `${siteMetadata.baseUrl}/og-image.jpg`,
+  logo: `${siteMetadata.baseUrl}/icon-512.png`,
+  amenities: ["강남 전 지역 무료 픽업 (예약 고객)", "무료 발렛파킹 (예약 고객)", "프라이빗 룸", "최신 음향·조명 시설"],
 };
 
-export const seoLandingPages = [
+export const ogImage = {
+  url: `${siteMetadata.baseUrl}/og-image.jpg`,
+  width: 1200,
+  height: 630,
+  type: "image/jpeg",
+  alt: "강남 달토 달리는토끼(Running Rabbit) 삼정호텔 지하 입구",
+};
+
+// 화면의 FAQ 영역(#faq)과 문구를 일치시켜야 합니다. (구조화 데이터는 화면에 보이는 내용과 같아야 함)
+export const faqItems = [
   {
-    slug: "dalto",
-    title: "달토",
-    description: "달토 뜻, 강남달토 위치, 예약 방법을 공식 홈페이지에서 확인하세요.",
-    keywords: ["달토", "달토 뜻", "달토 예약", "달토 위치", "달토 공식"],
+    question: "강남 달토 위치가 어디인가요?",
+    answer:
+      "서울특별시 강남구 역삼동 604-11 삼정호텔 지하에 위치합니다. 강남역·역삼역·신논현역·언주역 모두 도보로 이동 가능한 최적의 접근성입니다.",
   },
   {
-    slug: "gangnam-dalto",
-    title: "강남달토",
-    description: "강남달토 공식 안내: 역삼동 삼정호텔 지하 위치, 픽업, 예약, 시설 정보.",
-    keywords: ["강남달토", "강남 달토", "강남달토 예약", "강남달토 위치", "강남달토 픽업"],
+    question: "강남 달토 가격(주대)은 얼마인가요?",
+    answer:
+      "가격은 인원수, 시간대, 코스 구성에 따라 달라집니다. 정확한 가격은 대표 지예은에게 직접 문의해 주시면 친절하게 안내해드립니다. 010-5733-8710",
   },
   {
-    slug: "running-rabbit",
-    title: "러닝래빗·러닝레빗",
-    description: "러닝래빗·러닝레빗으로 검색하는 Running Rabbit 공식 안내 페이지입니다.",
-    keywords: ["러닝래빗", "러닝레빗", "런닝래빗", "런닝레빗", "Running Rabbit"],
+    question: "달토는 365일 연중무휴로 운영하나요?",
+    answer: "네, 공휴일 포함 365일 연중무휴로 운영합니다. 매일 오후 6시 오픈하여 익일 오후 3시까지 1·2부 통합 운영됩니다.",
   },
   {
-    slug: "dalineun-tokki",
-    title: "달리는토끼",
-    description: "달리는토끼 공식 정보: 브랜드 소개, 위치, 후기, 영업 안내, 예약 상담.",
-    keywords: ["달리는토끼", "강남 달리는토끼", "달리는토끼 예약", "달리는토끼 영업", "달리는토끼 공식"],
+    question: "픽업 서비스가 있나요?",
+    answer:
+      "예약 고객에 한해 강남 전 지역 고급 승용차 무료 픽업 서비스를 제공합니다. 자가용 이용 고객에게는 호텔 발렛파킹도 무료로 지원합니다.",
   },
   {
-    slug: "samjeong-hotel",
-    title: "삼정호텔 달토",
-    description: "삼정호텔 지하 강남달토 위치와 교통, 주차, 발렛, 픽업 안내.",
-    keywords: ["삼정호텔", "삼정호텔 달토", "삼정호텔 가라오케", "역삼동 삼정호텔", "삼정호텔 하이퍼블릭"],
+    question: "달토·달리는토끼·런닝래빗 같은 곳인가요?",
+    answer:
+      "네, 동일한 업장입니다. 정식 상호는 '주식회사 달리는토끼'이며, 영문명 'Running Rabbit'을 한국어로 줄여 '달토'로 불립니다.",
   },
   {
-    slug: "reviews",
-    title: "달리는토끼 후기",
-    description: "달리는토끼 후기 확인 시 가격, 응대, 룸 컨디션 등 핵심 체크포인트를 안내합니다.",
-    keywords: ["달리는토끼 후기", "달토 후기", "강남달토 후기", "러닝래빗 후기", "하이퍼블릭 후기"],
-  },
-  {
-    slug: "staff",
-    title: "달리는토끼 영업진",
-    description: "달리는토끼 영업진 및 예약 담당 상담 채널을 안내합니다.",
-    keywords: ["달리는토끼 영업진", "달토 영업진", "강남달토 상담", "달토 담당", "달토 예약 상담"],
-  },
-  {
-    slug: "price",
-    title: "달리는토끼 주대",
-    description: "달리는토끼 주대는 인원, 시간대, 코스에 따라 달라지며 예약 전 상담으로 안내합니다.",
-    keywords: ["달리는토끼 주대", "달토 가격", "달토 주대", "강남달토 가격", "강남 하이퍼블릭 가격"],
-  },
-  {
-    slug: "dalto-entry",
-    title: "달토출근부·달토엔트리",
-    description: "달토출근부와 달토엔트리 확인 동선, 오늘 출근 현황, 예약 전 체크포인트를 안내합니다.",
-    keywords: ["달토출근부", "달토 엔트리", "달토엔트리", "강남달토 출근부", "달토 오늘 출근"],
-  },
-  {
-    slug: "dalto-waiting",
-    title: "달토웨이팅",
-    description: "달토웨이팅과 실시간 룸 현황을 확인하고 예약 전 대기 상황을 참고하세요.",
-    keywords: ["달토웨이팅", "달토 대기", "달토 룸현황", "강남달토 웨이팅", "달토 실시간"],
-  },
-  {
-    slug: "dalto-choice-talk",
-    title: "달토초이스톡",
-    description: "달토초이스톡 확인 동선과 출근부·엔트리 기반 예약 상담 포인트를 안내합니다.",
-    keywords: ["달토초이스톡", "달토 초이스톡", "강남달토 초이스톡", "달토 초이스", "달토 상담톡"],
-  },
-  {
-    slug: "gangnam-hyperpublic",
-    title: "강남 하이퍼블릭",
-    description: "강남 하이퍼블릭 검색자를 위한 달토 공식 안내: 위치, 예약, 룸 시설, 픽업 정보를 확인하세요.",
-    keywords: ["강남 하이퍼블릭", "강남 하이퍼블릭 가라오케", "역삼동 하이퍼블릭", "하이퍼블릭 예약", "강남 대형 하이퍼블릭"],
-  },
-  {
-    slug: "gangnam-karaoke",
-    title: "강남 가라오케",
-    description: "강남 가라오케와 역삼동 룸 예약을 찾는 고객을 위한 달토 시설·가격·위치 안내입니다.",
-    keywords: ["강남 가라오케", "역삼동 가라오케", "삼정호텔 가라오케", "강남 룸 예약", "강남 프리미엄 가라오케"],
-  },
-  {
-    slug: "yeoksam-karaoke",
-    title: "역삼동 가라오케",
-    description: "역삼동 가라오케 검색 시 참고할 수 있는 삼정호텔 지하 달토 위치·예약·픽업 안내입니다.",
-    keywords: ["역삼동 가라오케", "역삼 가라오케", "역삼동 룸", "역삼동 달토", "역삼동 하이퍼블릭"],
-  },
-  {
-    slug: "gangnam-pickup",
-    title: "강남 무료픽업",
-    description: "강남 전 지역 예약 고객 무료픽업과 발렛파킹 이용 동선을 달토 공식 홈페이지에서 확인하세요.",
-    keywords: ["강남 무료픽업", "달토 픽업", "강남달토 픽업", "강남 발렛파킹", "삼정호텔 발렛"],
+    question: "혼자 방문해도 되나요?",
+    answer:
+      "가능합니다. 1인 전용 패키지도 운영 중이며, 매니저 수 배정도 조정 가능합니다. 방문 전 전화 상담을 통해 최적의 코스를 안내받으세요.",
   },
 ];
 
-export const seoKeywordHub = Array.from(
-  new Set([...siteMetadata.keywords, ...seoLandingPages.flatMap((page) => page.keywords ?? [page.title])])
-);
+// 예전 키워드 랜딩 페이지 주소들. 홈과 본문이 동일해 중복·도어웨이 페이지로 평가될 위험이 있어
+// 별도 페이지로 색인시키지 않고 홈의 관련 섹션으로 301 이동시킵니다(기존 색인·외부 링크 평가는 홈으로 이전).
+export const legacyLandingRedirects = {
+  dalto: "/",
+  "gangnam-dalto": "/",
+  "running-rabbit": "/",
+  "dalineun-tokki": "/",
+  "gangnam-hyperpublic": "/",
+  "gangnam-karaoke": "/",
+  "samjeong-hotel": "/#location",
+  "yeoksam-karaoke": "/#location",
+  reviews: "/#reviews",
+  staff: "/#about",
+  price: "/#pricing",
+  "dalto-entry": "/#live-info",
+  "dalto-waiting": "/#live-info",
+  "dalto-choice-talk": "/#live-info",
+  "gangnam-pickup": "/#features",
+};
 
-export const sitemapLastModified = "2026-07-19";
-
+// lastmod는 컨트롤러에서 실제 페이지/설정 파일 수정 시각으로 계산합니다.
 export const sitemapEntries = [
   {
     loc: `${siteMetadata.baseUrl}/`,
-    lastmod: sitemapLastModified,
     changefreq: "daily",
     priority: "1.0",
+    images: [
+      { loc: ogImage.url, title: ogImage.alt },
+      { loc: `${siteMetadata.baseUrl}/images/dalto/달토입구.png`, title: "강남 달토 입구" },
+      { loc: `${siteMetadata.baseUrl}/images/dalto/달토룸1.png`, title: "달토 프라이빗 룸 시설 1" },
+      { loc: `${siteMetadata.baseUrl}/images/dalto/달토룸2.png`, title: "달토 프라이빗 룸 시설 2" },
+      { loc: `${siteMetadata.baseUrl}/images/dalto/달토룸3.png`, title: "달토 프라이빗 룸 시설 3" },
+    ],
   },
-  ...seoLandingPages.map((page) => ({
-    loc: `${siteMetadata.baseUrl}/${page.slug}`,
-    lastmod: sitemapLastModified,
-    changefreq: page.slug === "reviews" ? "daily" : "weekly",
-    priority: page.slug === "reviews" ? "0.9" : "0.8",
-  })),
 ];
 
 export const rssFeedMetadata = {
